@@ -70,6 +70,7 @@ from .llm_judges.context_precision.metric import ContextPrecision
 from .llm_judges.context_recall.metric import ContextRecall
 from .llm_judges.g_eval.metric import GEval, GEvalPreset
 from .llm_judges.hallucination.metric import Hallucination
+from .llm_judges.llm_verifier.metric import LLMVerifier
 from .llm_judges.moderation.metric import Moderation
 from .llm_judges.llm_juries.metric import LLMJuriesJudge
 from .llm_judges.trajectory_accuracy import TrajectoryAccuracy
@@ -147,6 +148,7 @@ __all__ = [
     "SummarizationCoherenceJudge",
     "SummarizationConsistencyJudge",
     "LLMJuriesJudge",
+    "LLMVerifier",
     "ConversationThreadMetric",
     # "Factuality",
 ]
